@@ -1,0 +1,707 @@
+{
+  "raw_counts": {
+    "customers": 99441,
+    "sellers": 3095,
+    "orders": 99441,
+    "items": 112650
+  },
+  "purchase_window": [
+    "2017-01-01",
+    "2018-06-30"
+  ],
+  "promise_cutoff_inclusive": "2018-07-31",
+  "actual_cutoff_inclusive": "2018-08-31",
+  "order_dispositions": {
+    "after_snapshot": 5,
+    "eligible": 82370,
+    "immature_promise": 260,
+    "missing_date": 5,
+    "multi_seller": 1061,
+    "not_delivered": 2587,
+    "outside_window": 13153
+  },
+  "status_by_purchase_month": [
+    {
+      "month": "2016-09",
+      "status": "canceled",
+      "orders": 2
+    },
+    {
+      "month": "2016-09",
+      "status": "delivered",
+      "orders": 1
+    },
+    {
+      "month": "2016-09",
+      "status": "shipped",
+      "orders": 1
+    },
+    {
+      "month": "2016-10",
+      "status": "canceled",
+      "orders": 24
+    },
+    {
+      "month": "2016-10",
+      "status": "delivered",
+      "orders": 265
+    },
+    {
+      "month": "2016-10",
+      "status": "invoiced",
+      "orders": 18
+    },
+    {
+      "month": "2016-10",
+      "status": "processing",
+      "orders": 2
+    },
+    {
+      "month": "2016-10",
+      "status": "shipped",
+      "orders": 8
+    },
+    {
+      "month": "2016-10",
+      "status": "unavailable",
+      "orders": 7
+    },
+    {
+      "month": "2016-12",
+      "status": "delivered",
+      "orders": 1
+    },
+    {
+      "month": "2017-01",
+      "status": "canceled",
+      "orders": 3
+    },
+    {
+      "month": "2017-01",
+      "status": "delivered",
+      "orders": 750
+    },
+    {
+      "month": "2017-01",
+      "status": "invoiced",
+      "orders": 12
+    },
+    {
+      "month": "2017-01",
+      "status": "processing",
+      "orders": 9
+    },
+    {
+      "month": "2017-01",
+      "status": "shipped",
+      "orders": 16
+    },
+    {
+      "month": "2017-01",
+      "status": "unavailable",
+      "orders": 10
+    },
+    {
+      "month": "2017-02",
+      "status": "approved",
+      "orders": 1
+    },
+    {
+      "month": "2017-02",
+      "status": "canceled",
+      "orders": 17
+    },
+    {
+      "month": "2017-02",
+      "status": "delivered",
+      "orders": 1653
+    },
+    {
+      "month": "2017-02",
+      "status": "invoiced",
+      "orders": 11
+    },
+    {
+      "month": "2017-02",
+      "status": "processing",
+      "orders": 32
+    },
+    {
+      "month": "2017-02",
+      "status": "shipped",
+      "orders": 21
+    },
+    {
+      "month": "2017-02",
+      "status": "unavailable",
+      "orders": 45
+    },
+    {
+      "month": "2017-03",
+      "status": "canceled",
+      "orders": 33
+    },
+    {
+      "month": "2017-03",
+      "status": "delivered",
+      "orders": 2546
+    },
+    {
+      "month": "2017-03",
+      "status": "invoiced",
+      "orders": 3
+    },
+    {
+      "month": "2017-03",
+      "status": "processing",
+      "orders": 23
+    },
+    {
+      "month": "2017-03",
+      "status": "shipped",
+      "orders": 45
+    },
+    {
+      "month": "2017-03",
+      "status": "unavailable",
+      "orders": 32
+    },
+    {
+      "month": "2017-04",
+      "status": "approved",
+      "orders": 1
+    },
+    {
+      "month": "2017-04",
+      "status": "canceled",
+      "orders": 18
+    },
+    {
+      "month": "2017-04",
+      "status": "delivered",
+      "orders": 2303
+    },
+    {
+      "month": "2017-04",
+      "status": "invoiced",
+      "orders": 14
+    },
+    {
+      "month": "2017-04",
+      "status": "processing",
+      "orders": 10
+    },
+    {
+      "month": "2017-04",
+      "status": "shipped",
+      "orders": 49
+    },
+    {
+      "month": "2017-04",
+      "status": "unavailable",
+      "orders": 9
+    },
+    {
+      "month": "2017-05",
+      "status": "canceled",
+      "orders": 29
+    },
+    {
+      "month": "2017-05",
+      "status": "delivered",
+      "orders": 3546
+    },
+    {
+      "month": "2017-05",
+      "status": "invoiced",
+      "orders": 16
+    },
+    {
+      "month": "2017-05",
+      "status": "processing",
+      "orders": 23
+    },
+    {
+      "month": "2017-05",
+      "status": "shipped",
+      "orders": 55
+    },
+    {
+      "month": "2017-05",
+      "status": "unavailable",
+      "orders": 31
+    },
+    {
+      "month": "2017-06",
+      "status": "canceled",
+      "orders": 16
+    },
+    {
+      "month": "2017-06",
+      "status": "delivered",
+      "orders": 3135
+    },
+    {
+      "month": "2017-06",
+      "status": "invoiced",
+      "orders": 11
+    },
+    {
+      "month": "2017-06",
+      "status": "processing",
+      "orders": 12
+    },
+    {
+      "month": "2017-06",
+      "status": "shipped",
+      "orders": 47
+    },
+    {
+      "month": "2017-06",
+      "status": "unavailable",
+      "orders": 24
+    },
+    {
+      "month": "2017-07",
+      "status": "canceled",
+      "orders": 28
+    },
+    {
+      "month": "2017-07",
+      "status": "delivered",
+      "orders": 3872
+    },
+    {
+      "month": "2017-07",
+      "status": "invoiced",
+      "orders": 7
+    },
+    {
+      "month": "2017-07",
+      "status": "processing",
+      "orders": 11
+    },
+    {
+      "month": "2017-07",
+      "status": "shipped",
+      "orders": 56
+    },
+    {
+      "month": "2017-07",
+      "status": "unavailable",
+      "orders": 52
+    },
+    {
+      "month": "2017-08",
+      "status": "canceled",
+      "orders": 27
+    },
+    {
+      "month": "2017-08",
+      "status": "delivered",
+      "orders": 4193
+    },
+    {
+      "month": "2017-08",
+      "status": "invoiced",
+      "orders": 20
+    },
+    {
+      "month": "2017-08",
+      "status": "processing",
+      "orders": 18
+    },
+    {
+      "month": "2017-08",
+      "status": "shipped",
+      "orders": 41
+    },
+    {
+      "month": "2017-08",
+      "status": "unavailable",
+      "orders": 32
+    },
+    {
+      "month": "2017-09",
+      "status": "canceled",
+      "orders": 20
+    },
+    {
+      "month": "2017-09",
+      "status": "delivered",
+      "orders": 4150
+    },
+    {
+      "month": "2017-09",
+      "status": "invoiced",
+      "orders": 17
+    },
+    {
+      "month": "2017-09",
+      "status": "processing",
+      "orders": 22
+    },
+    {
+      "month": "2017-09",
+      "status": "shipped",
+      "orders": 38
+    },
+    {
+      "month": "2017-09",
+      "status": "unavailable",
+      "orders": 38
+    },
+    {
+      "month": "2017-10",
+      "status": "canceled",
+      "orders": 26
+    },
+    {
+      "month": "2017-10",
+      "status": "delivered",
+      "orders": 4478
+    },
+    {
+      "month": "2017-10",
+      "status": "invoiced",
+      "orders": 16
+    },
+    {
+      "month": "2017-10",
+      "status": "processing",
+      "orders": 20
+    },
+    {
+      "month": "2017-10",
+      "status": "shipped",
+      "orders": 33
+    },
+    {
+      "month": "2017-10",
+      "status": "unavailable",
+      "orders": 58
+    },
+    {
+      "month": "2017-11",
+      "status": "canceled",
+      "orders": 37
+    },
+    {
+      "month": "2017-11",
+      "status": "created",
+      "orders": 2
+    },
+    {
+      "month": "2017-11",
+      "status": "delivered",
+      "orders": 7289
+    },
+    {
+      "month": "2017-11",
+      "status": "invoiced",
+      "orders": 35
+    },
+    {
+      "month": "2017-11",
+      "status": "processing",
+      "orders": 25
+    },
+    {
+      "month": "2017-11",
+      "status": "shipped",
+      "orders": 72
+    },
+    {
+      "month": "2017-11",
+      "status": "unavailable",
+      "orders": 84
+    },
+    {
+      "month": "2017-12",
+      "status": "canceled",
+      "orders": 11
+    },
+    {
+      "month": "2017-12",
+      "status": "created",
+      "orders": 2
+    },
+    {
+      "month": "2017-12",
+      "status": "delivered",
+      "orders": 5513
+    },
+    {
+      "month": "2017-12",
+      "status": "invoiced",
+      "orders": 13
+    },
+    {
+      "month": "2017-12",
+      "status": "processing",
+      "orders": 35
+    },
+    {
+      "month": "2017-12",
+      "status": "shipped",
+      "orders": 57
+    },
+    {
+      "month": "2017-12",
+      "status": "unavailable",
+      "orders": 42
+    },
+    {
+      "month": "2018-01",
+      "status": "canceled",
+      "orders": 34
+    },
+    {
+      "month": "2018-01",
+      "status": "delivered",
+      "orders": 7069
+    },
+    {
+      "month": "2018-01",
+      "status": "invoiced",
+      "orders": 15
+    },
+    {
+      "month": "2018-01",
+      "status": "processing",
+      "orders": 29
+    },
+    {
+      "month": "2018-01",
+      "status": "shipped",
+      "orders": 74
+    },
+    {
+      "month": "2018-01",
+      "status": "unavailable",
+      "orders": 48
+    },
+    {
+      "month": "2018-02",
+      "status": "canceled",
+      "orders": 73
+    },
+    {
+      "month": "2018-02",
+      "status": "created",
+      "orders": 1
+    },
+    {
+      "month": "2018-02",
+      "status": "delivered",
+      "orders": 6555
+    },
+    {
+      "month": "2018-02",
+      "status": "invoiced",
+      "orders": 6
+    },
+    {
+      "month": "2018-02",
+      "status": "processing",
+      "orders": 6
+    },
+    {
+      "month": "2018-02",
+      "status": "shipped",
+      "orders": 57
+    },
+    {
+      "month": "2018-02",
+      "status": "unavailable",
+      "orders": 30
+    },
+    {
+      "month": "2018-03",
+      "status": "canceled",
+      "orders": 26
+    },
+    {
+      "month": "2018-03",
+      "status": "delivered",
+      "orders": 7003
+    },
+    {
+      "month": "2018-03",
+      "status": "invoiced",
+      "orders": 23
+    },
+    {
+      "month": "2018-03",
+      "status": "processing",
+      "orders": 9
+    },
+    {
+      "month": "2018-03",
+      "status": "shipped",
+      "orders": 133
+    },
+    {
+      "month": "2018-03",
+      "status": "unavailable",
+      "orders": 17
+    },
+    {
+      "month": "2018-04",
+      "status": "canceled",
+      "orders": 15
+    },
+    {
+      "month": "2018-04",
+      "status": "delivered",
+      "orders": 6798
+    },
+    {
+      "month": "2018-04",
+      "status": "invoiced",
+      "orders": 14
+    },
+    {
+      "month": "2018-04",
+      "status": "processing",
+      "orders": 8
+    },
+    {
+      "month": "2018-04",
+      "status": "shipped",
+      "orders": 99
+    },
+    {
+      "month": "2018-04",
+      "status": "unavailable",
+      "orders": 5
+    },
+    {
+      "month": "2018-05",
+      "status": "canceled",
+      "orders": 24
+    },
+    {
+      "month": "2018-05",
+      "status": "delivered",
+      "orders": 6749
+    },
+    {
+      "month": "2018-05",
+      "status": "invoiced",
+      "orders": 24
+    },
+    {
+      "month": "2018-05",
+      "status": "processing",
+      "orders": 6
+    },
+    {
+      "month": "2018-05",
+      "status": "shipped",
+      "orders": 54
+    },
+    {
+      "month": "2018-05",
+      "status": "unavailable",
+      "orders": 16
+    },
+    {
+      "month": "2018-06",
+      "status": "canceled",
+      "orders": 18
+    },
+    {
+      "month": "2018-06",
+      "status": "delivered",
+      "orders": 6099
+    },
+    {
+      "month": "2018-06",
+      "status": "invoiced",
+      "orders": 3
+    },
+    {
+      "month": "2018-06",
+      "status": "shipped",
+      "orders": 43
+    },
+    {
+      "month": "2018-06",
+      "status": "unavailable",
+      "orders": 4
+    },
+    {
+      "month": "2018-07",
+      "status": "canceled",
+      "orders": 41
+    },
+    {
+      "month": "2018-07",
+      "status": "delivered",
+      "orders": 6159
+    },
+    {
+      "month": "2018-07",
+      "status": "invoiced",
+      "orders": 13
+    },
+    {
+      "month": "2018-07",
+      "status": "processing",
+      "orders": 1
+    },
+    {
+      "month": "2018-07",
+      "status": "shipped",
+      "orders": 60
+    },
+    {
+      "month": "2018-07",
+      "status": "unavailable",
+      "orders": 18
+    },
+    {
+      "month": "2018-08",
+      "status": "canceled",
+      "orders": 84
+    },
+    {
+      "month": "2018-08",
+      "status": "delivered",
+      "orders": 6351
+    },
+    {
+      "month": "2018-08",
+      "status": "invoiced",
+      "orders": 23
+    },
+    {
+      "month": "2018-08",
+      "status": "shipped",
+      "orders": 47
+    },
+    {
+      "month": "2018-08",
+      "status": "unavailable",
+      "orders": 7
+    },
+    {
+      "month": "2018-09",
+      "status": "canceled",
+      "orders": 15
+    },
+    {
+      "month": "2018-09",
+      "status": "shipped",
+      "orders": 1
+    },
+    {
+      "month": "2018-10",
+      "status": "canceled",
+      "orders": 4
+    }
+  ],
+  "total_eligible_sellers": 2585,
+  "watchlist_sellers": 127
+}

@@ -1,0 +1,16 @@
+// Add each definition as a separate measure in Power BI Desktop.
+Eligible Orders = SUM(RouteMonth[orders])
+Late Orders = SUM(RouteMonth[late])
+Severe Late Orders = SUM(RouteMonth[severe])
+On Time Orders = [Eligible Orders] - [Late Orders]
+Late Rate = DIVIDE([Late Orders], [Eligible Orders])
+On Time Rate = DIVIDE([On Time Orders], [Eligible Orders])
+Severe Late Rate = DIVIDE([Severe Late Orders], [Eligible Orders])
+Average Delivery Days = DIVIDE(SUM(RouteMonth[delivery_days]), [Eligible Orders])
+Average Estimated Days = DIVIDE(SUM(RouteMonth[promise_days]), [Eligible Orders])
+Average Overdue Days (Late Only) = DIVIDE(SUM(RouteMonth[late_days]), [Late Orders])
+Seller Comparable Orders = SUM(SellerWatchlist[comparable_orders])
+Seller Comparable Late = SUM(SellerWatchlist[comparable_late])
+Seller Expected Late = SUM(SellerWatchlist[expected_late])
+Seller Excess Late = [Seller Comparable Late] - [Seller Expected Late]
+Seller Peer Coverage = DIVIDE([Seller Comparable Orders], SUM(SellerWatchlist[orders]))

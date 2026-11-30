@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delivery Reliability | Olist portfolio study</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<main>
+  <header class="head">
+    <div><div class="eyebrow">Operations analytics / Portfolio study</div><h1>Delivery reliability</h1><p>When did Olist orders miss their delivery promise, and which routes deserve a closer look?</p></div>
+    <div class="study"><strong>Brazil · Olist marketplace</strong><span>Orders placed Jan 2017–Jun 2018</span></div>
+  </header>
+  <nav aria-label="Dashboard views">
+    <button id="overview-tab" type="button" aria-controls="overview" aria-pressed="true">Overview</button>
+    <button id="diagnostics-tab" type="button" aria-controls="diagnostics" aria-pressed="false">Route &amp; seller diagnostics</button>
+  </nav>
+  <section id="filters" class="filters" aria-label="Order filters">
+    <label>Purchase month<select id="month"></select></label>
+    <label>Seller state<select id="origin"></select></label>
+    <label>Customer state<select id="destination"></select></label>
+    <button type="button" class="reset" id="reset">Reset filters</button>
+  </section>
+  <div class="selection" id="selection" aria-live="polite"></div>
+  <section id="overview" aria-label="Performance overview">
+    <div class="stats" id="stats"></div>
+    <div class="split">
+      <article class="panel">
+        <div class="panel-head"><div class="eyebrow">01 / Trend</div><h2>Late delivery by purchase month</h2><p>Share of eligible orders delivered after the estimated calendar day.</p></div>
+        <div id="trend"></div>
+        <details><summary>Monthly values</summary><div id="monthly" class="table-wrap" tabindex="0" role="region" aria-label="Monthly values"></div></details>
+      </article>
+      <article class="panel">
+        <div class="panel-head"><div class="eyebrow">02 / Geography</div><h2>Same state vs. cross state</h2><p>Shown with current order filters. State is a route proxy, not a carrier record.</p></div>
+        <div id="geography"></div>
+        <p class="caption">On time does not necessarily mean fast: estimated delivery windows can differ by route and month.</p>
+      </article>
+    </div>
+  </section>
+  <section id="diagnostics" aria-label="Delivery diagnostics" hidden>
+    <article class="panel">
+      <div class="panel-head diag"><div><div class="eyebrow">03 / Route triage</div><h2>Routes to investigate</h2><p>Current order filters apply. Rank by late volume or by late rate.</p></div><div class="controls"><label>Rank by<select id="route-sort"><option value="late">Late orders</option><option value="rate">Late rate</option></select></label><label>Minimum orders<select id="route-min"><option value="1">1</option><option value="100" selected>100</option><option value="500">500</option></select></label></div></div>
+      <div id="routes" class="table-wrap" tabindex="0" role="region" aria-label="Route rankings"></div>
+    </article>
+    <article class="panel">
+      <div class="panel-head diag"><div><div class="eyebrow">04 / Seller screening</div><h2>Seller watchlist</h2><p>All study months and routes, independent of the order filters. Compare each seller with other sellers on the same route and purchase month.</p></div><div class="controls"><label>Seller state<select id="seller-state"></select></label></div></div>
+      <div id="sellers" class="table-wrap" tabindex="0" role="region" aria-label="Seller watchlist"></div>
+      <p class="caption">Ranked by comparable late orders minus expected late orders. At least 100 comparable orders and 80% comparison coverage required. A screening flag is not proof of seller fault.</p>
+    </article>
+  </section>
+  <details class="method"><summary>Data coverage &amp; definitions</summary><dl id="audit"></dl><p>Delivery is late if its calendar date is after the order estimate. The cohort excludes multi-seller orders, and includes only delivered orders with a valid date pair, promises by July 31, 2018, and actual delivery by August 31, 2018. This is not an on-time-in-full purchase-order metric.</p></details>
+  <footer>Source: <a href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce">Brazilian E-Commerce Public Dataset by Olist</a>, version 2. Aggregated and transformed for this study. <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</footer>
+  <noscript>JavaScript is needed to render the embedded dashboard.</noscript>
+</main>
+<script type="application/json" id="study-data">@@DATA@@</script>
+<script>@@SCRIPT@@</script>
+</body>
+</html>
