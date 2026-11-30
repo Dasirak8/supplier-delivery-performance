@@ -2,6 +2,8 @@
 
 **São Paulo → Rio de Janeiro was the first route to investigate:** 1,119 late deliveries out of 7,140 orders. It accounted for 18.9% of all misses in the study. Overall, **92.82%** of 82,370 eligible delivered orders arrived by their estimated date. These are historical observations, not a current Olist scorecard.
 
+**[View the dashboard PDF](docs/dashboard.pdf)** — both dashboard views, ready to open in GitHub’s PDF preview. No setup required.
+
 ![Overview dashboard with on-time KPIs, monthly late-rate chart, and geographic comparison](docs/overview.png)
 
 ## Business question
@@ -12,7 +14,8 @@ Where should a marketplace operations team investigate missed delivery promises 
 
 | Item | What to open |
 |---|---|
-| Interactive dashboard | Download [`docs/dashboard.html`](docs/dashboard.html) and open it in a browser. It runs offline with no account, server, or CDN. Use **Overview** or **Route & Seller Diagnostics**. |
+| Dashboard PDF | [View the two-page snapshot](docs/dashboard.pdf) in GitHub or download it. |
+| Interactive dashboard | Open the [HTML file page](docs/dashboard.html), choose **Download raw file**, then open the saved `.html` file in a browser to use the filters offline. |
 | Findings and recommendations | [`FINDINGS.md`](FINDINGS.md), with denominators, comparison rules and limits. |
 | Data cleaning and model | [`pipeline.py`](pipeline.py), [`sql/model.sql`](sql/model.sql), [`source.lock.json`](source.lock.json). |
 | Audit and dashboard tables | [`outputs/quality_audit.json`](outputs/quality_audit.json), [`outputs/route_month.csv`](outputs/route_month.csv) and [`outputs/seller_watchlist.csv`](outputs/seller_watchlist.csv). |
